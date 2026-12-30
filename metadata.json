@@ -1,0 +1,6 @@
+{
+  "name": "BloxForge Studio",
+  "description": "Estúdio 3D completo no navegador inspirado no Roblox Studio para criar jogos, itens, terreno, scripts Luau, testar em 3ª pessoa e exportar arquivos .rbxlx e .obj.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
